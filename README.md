@@ -27,10 +27,10 @@ Analyzed a randomized email experiment involving 64,000 customers
 using R and Power BI, with reproducible results and documented
 validation.
 
-- **Primary — purchase conversion:** Estimated increases of
+- **Primary - purchase conversion:** Estimated increases of
   0.681 percentage points for the men's campaign and 0.311
   percentage points for the women's campaign versus no email.
-- **Secondary — spending:** Estimated additional revenue of
+- **Secondary - spending:** Estimated additional revenue of
   $0.770 and $0.424 per assigned customer, respectively,
   including customers who spent zero.
 
