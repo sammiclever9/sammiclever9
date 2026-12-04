@@ -40,3 +40,19 @@ and a GitHub Actions workflow that verifies results automatically
 on relevant pushes and pull requests, with manual execution available.
 
 [Explore the project](https://github.com/sammiclever9/email-campaign-incrementality) . [Download v1.2.0](https://github.com/sammiclever9/email-campaign-incrementality/releases/tag/v1.2.0)
+
+
+### Bike-Rental Demand Forecasting
+
+Built rolling one-hour forecasts using Python, rental-history
+features, calendar information, and chronological evaluation.
+
+- **Validation:** Compared eight methods on 4,328 common hours
+  before selecting the weekday-hour regression.
+- **Held-out test:** Achieved MAE 40.42 versus 62.61 for the
+  previous-week baseline, a 35.4% reduction across 4,306 hours.
+
+Includes source audits, lag-timing checks, verified reproduction,
+and separate Power BI pages for model selection and test performance.
+
+[Explore the project](https://github.com/sammiclever9/bike-rental-demand-forecasting) · [Download v1.0.0](https://github.com/sammiclever9/bike-rental-demand-forecasting/releases/tag/v1.0.0)
