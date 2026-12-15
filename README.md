@@ -56,3 +56,18 @@ Includes source audits, lag-timing checks, verified reproduction,
 and separate Power BI pages for model selection and test performance.
 
 [Explore the project](https://github.com/sammiclever9/bike-rental-demand-forecasting) · [Download v1.0.0](https://github.com/sammiclever9/bike-rental-demand-forecasting/releases/tag/v1.0.0)
+
+
+### Retail Sales Data Pipeline
+
+[Repository](https://github.com/sammiclever9/retail-sales-data-pipeline) |
+[Release v1.0.0](https://github.com/sammiclever9/retail-sales-data-pipeline/releases/tag/v1.0.0)
+
+Built a reproducible Python, DuckDB SQL, and Parquet pipeline with a
+two-page Power BI dashboard. Reconciled 23,195 merchandise documents
+and 4,362 identified customers, with all eleven reporting and validation
+CSVs reproduced in a fresh-download test.
+
+Missing customer IDs remain included in merchandise totals and are
+reported separately from identified-customer activity. Cancellation
+documents remain separate from positive purchase orders.
