@@ -71,3 +71,21 @@ CSVs reproduced in a fresh-download test.
 Missing customer IDs remain included in merchandise totals and are
 reported separately from identified-customer activity. Cancellation
 documents remain separate from positive purchase orders.
+
+
+### Data Loading Factorial Experiment
+
+Designed a randomized, blocked 2×2×2 experiment in R and DuckDB to compare CSV and Parquet load times across row counts and columns read. Ran 40 warm-cache trials on one computer and presented the results in Power BI.
+
+Across the tested conditions, the geometric mean load time for Parquet was **8.6% of CSV's** (95% CI 8.2% to 8.9%). The advantage was greatest when reading two columns.
+
+[Explore the project](https://github.com/sammiclever9/data-loading-factorial-experiment)
+
+
+### Heart Failure Survival Analysis
+
+Analyzed follow-up data for 299 patients in the UCI Heart Failure Clinical Records dataset using R, Kaplan–Meier curves, and Cox regression. The project includes proportional hazards checks and a Power BI dashboard.
+
+Estimated 90-day survival was **76.3%**. An exploratory analysis after day 30 found that an ejection fraction of 30% or lower was associated with a higher death hazard than an ejection fraction of 45% or higher (adjusted hazard ratio 3.42, 95% CI 1.69 to 6.95).
+
+[Explore the project](https://github.com/sammiclever9/heart-failure-survival-analysis)
