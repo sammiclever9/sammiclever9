@@ -75,7 +75,7 @@ documents remain separate from positive purchase orders.
 
 ### Data Loading Factorial Experiment
 
-Designed a randomized, blocked 2×2×2 experiment in R and DuckDB to compare CSV and Parquet load times across row counts and columns read. Ran 40 warm-cache trials on one computer and presented the results in Power BI.
+Designed a randomized, blocked 2×2×2 experiment in R and DuckDB to compare CSV and Parquet load times across row counts and columns read. Ran 40 warm-cache trials on one computer and presented the results in Power BI. Parquet was faster in every condition, by about 3 to 44 times, with the largest advantage when reading few columns. Predictions were written in advance and scored honestly (3 of 5 right).
 
 Across the tested conditions, the geometric mean load time for Parquet was **8.6% of CSV's** (95% CI 8.2% to 8.9%). The advantage was greatest when reading two columns.
 
