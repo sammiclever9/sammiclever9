@@ -8,7 +8,7 @@ I build reproducible data solutions that turn complex information into trustwort
 - **Data engineering:** SQL, Python, PySpark, DuckDB, Parquet, AWS S3, Glue and Lambda.
 - **Analytics & reporting:** Power BI, Tableau and Excel; reproducibility, data quality and results communication.
 
-[Personal portfolio](https://sammiclever9.github.io/) · [CleverStreams LLC](https://cleverstreams.knitcinch256.chatgpt.site/)
+[Personal portfolio](https://sammiclever9.github.io/) · [CleverStreams LLC](https://cleverstreams.com/)
 
 ## Project portfolio
 
@@ -24,7 +24,7 @@ These are independent demonstrations, not client deployments. Public benchmark a
 
 Built a deterministic synthetic factory ledger that preserves raw deliveries, resolves revisions and duplicates, quarantines conflicts and reconciles machine counts, packaging, work in process and recorded scrap. SQL and PySpark reproduced the same 133 audit records, 128 hourly slots and 16 shifts; **9 shifts were complete, 7 withheld**. Across complete shifts, −4 signed units versus 32 absolute residual units highlights how differences can cancel. Includes 15 passing tests, an interactive drill-through Studio and editable Power BI report.
 
-**[Project repository](https://github.com/sammiclever9/production-data-engineering-intelligence)** · [Download source (.zip, fe3e2f5)](https://github.com/sammiclever9/production-data-engineering-intelligence/archive/fe3e2f543f5549da329e359d52ecc37ab3d647d7.zip) · [Interactive studio](https://cleverstreams.knitcinch256.chatgpt.site/production-data-engineering-studio.html) · [Power BI report setup](https://github.com/sammiclever9/production-data-engineering-intelligence/tree/fe3e2f543f5549da329e359d52ecc37ab3d647d7/powerbi)
+**[Project repository](https://github.com/sammiclever9/production-data-engineering-intelligence)** · [Download source (.zip, fe3e2f5)](https://github.com/sammiclever9/production-data-engineering-intelligence/archive/fe3e2f543f5549da329e359d52ecc37ab3d647d7.zip) · [Interactive studio](https://cleverstreams.com/production-data-engineering-studio.html) · [Power BI report setup](https://github.com/sammiclever9/production-data-engineering-intelligence/tree/fe3e2f543f5549da329e359d52ecc37ab3d647d7/powerbi)
 
 ### Plant Energy Intelligence
 
@@ -32,7 +32,7 @@ Built a deterministic synthetic factory ledger that preserves raw deliveries, re
 
 Transformed 35,040 public steel-plant meter readings into 8,760 hourly observations and evaluated a day-ahead energy forecast. Held-out November–December 2018 MAE was **33.83 versus 48.19 kWh** for the prior-week baseline, a 29.79% reduction in forecast error over 1,464 hours (not energy savings). Includes chronological validation, uncertainty calibration and an interactive browser replay and Power BI report.
 
-**[Project repository](https://github.com/sammiclever9/plant-energy-intelligence)** · [Download source (.zip, be0aa30)](https://github.com/sammiclever9/plant-energy-intelligence/archive/be0aa3075ad5852b72c4932e3abe38a86babc696.zip) · [Interactive studio](https://cleverstreams.knitcinch256.chatgpt.site/plant-energy-studio.html) · [Power BI report setup](https://github.com/sammiclever9/plant-energy-intelligence/tree/be0aa3075ad5852b72c4932e3abe38a86babc696/powerbi)
+**[Project repository](https://github.com/sammiclever9/plant-energy-intelligence)** · [Download source (.zip, be0aa30)](https://github.com/sammiclever9/plant-energy-intelligence/archive/be0aa3075ad5852b72c4932e3abe38a86babc696.zip) · [Interactive studio](https://cleverstreams.com/plant-energy-studio.html) · [Power BI report setup](https://github.com/sammiclever9/plant-energy-intelligence/tree/be0aa3075ad5852b72c4932e3abe38a86babc696/powerbi)
 
 ### Predictive Maintenance Intelligence
 
@@ -40,7 +40,7 @@ Transformed 35,040 public steel-plant meter readings into 8,760 hourly observati
 
 Replayed one real University of Cincinnati IMS bearing experiment hosted by NASA, extracting features from vibration signals and comparing RMS with Isolation Forest. For the bearing with a documented endpoint fault, the first RMS and Isolation Forest alerts came **66 h 20 min and 64 h 20 min** before the last recording, respectively; both methods produced six review episodes and alerted on all three companion bearings. A single historical run demonstrates inspection prioritization, not field diagnosis or remaining useful life.
 
-**[Project repository](https://github.com/sammiclever9/predictive-maintenance-intelligence)** · [Download source (.zip, a7c8eda)](https://github.com/sammiclever9/predictive-maintenance-intelligence/archive/a7c8eda098b82cb44abbe01ebc267bb8032fa6d2.zip) · [Interactive studio](https://cleverstreams.knitcinch256.chatgpt.site/predictive-maintenance-studio.html) · [Power BI report setup](https://github.com/sammiclever9/predictive-maintenance-intelligence/tree/a7c8eda098b82cb44abbe01ebc267bb8032fa6d2/powerbi)
+**[Project repository](https://github.com/sammiclever9/predictive-maintenance-intelligence)** · [Download source (.zip, a7c8eda)](https://github.com/sammiclever9/predictive-maintenance-intelligence/archive/a7c8eda098b82cb44abbe01ebc267bb8032fa6d2.zip) · [Interactive studio](https://cleverstreams.com/predictive-maintenance-studio.html) · [Power BI report setup](https://github.com/sammiclever9/predictive-maintenance-intelligence/tree/a7c8eda098b82cb44abbe01ebc267bb8032fa6d2/powerbi)
 
 ## Data engineering & predictive analytics
 
