@@ -28,11 +28,13 @@ A month-separated evaluation of 4,725 completed retail sessions gave **0.342 ave
 
 ### Marketplace Experimentation Intelligence
 
-*Python · SciPy · Randomization inference*
+*Python · Randomized switchback trials · Monte Carlo simulation*
 
-A synthetic dispatch switchback across 160 randomized zone-day pairs increased conversion **2.23 percentage points (95% CI 1.31–3.14)**. The upper limit for additional late orders was 0.62 per 100 eligible arrivals, above the pre-set 0.35 margin. The decision was to hold expansion; these are simulated results.
+How big should the next dispatch trial be? V1.1 tests 224 designs against two conditions: increase conversion and rule out 0.35 or more additional late orders per 100 eligible arrivals. Assuming 1.50 more orders and 0.15 more late orders per 100 arrivals, **480 zone-day pairs** was the first tested reference design whose lower simulation interval bound cleared the 80% target. Both checks passed in **86.18%** of 5,000 simulations (95% Monte Carlo interval: 85.20% to 87.11%). With greater variability, even 640 pairs reached only 68.52%.
 
-**[Project repository](https://github.com/sammiclever9/marketplace-experimentation-intelligence)** · [Intelligence Hub](https://sammiclever9.github.io/studios/marketplace-experimentation-intelligence/index.html) · [Launch Studio](https://sammiclever9.github.io/studios/marketplace-experimentation-intelligence/studio.html) · [Download source (.zip, 1d5c096)](https://github.com/sammiclever9/marketplace-experimentation-intelligence/archive/1d5c096ea2db76c172457e9ea8fed03ffe969423.zip)
+The V1.0 switchback is a separate synthetic experiment. Across 160 zone-day pairs, conversion rose 2.23 percentage points (95% interval: 1.31 to 3.14), but the upper limit for extra late orders was 0.62 per 100 arrivals. The experiment could not rule out harm above the 0.35 margin. V1.1 helps plan another trial; it does not change the decision to hold expansion.
+
+**[Project repository](https://github.com/sammiclever9/marketplace-experimentation-intelligence)** · [Intelligence Hub](https://sammiclever9.github.io/studios/marketplace-experimentation-intelligence/index.html) · [Launch Studio](https://sammiclever9.github.io/studios/marketplace-experimentation-intelligence/studio.html) · [Trial Planner](https://sammiclever9.github.io/studios/marketplace-experimentation-intelligence/planner.html) · [V1.1 release notes](https://github.com/sammiclever9/marketplace-experimentation-intelligence/releases/tag/v1.1.0) · [Download V1.1 code (.zip)](https://github.com/sammiclever9/marketplace-experimentation-intelligence/archive/b0ef5bca9c7aafbe3bd39f3274d64ac2d37923d5.zip) · [V1.0 baseline](https://github.com/sammiclever9/marketplace-experimentation-intelligence/releases/tag/v1.0.0) · [Compare versions](https://github.com/sammiclever9/marketplace-experimentation-intelligence/compare/v1.0.0...v1.1.0)
 
 ### Follow-up Lens: Survival & Missingness
 
