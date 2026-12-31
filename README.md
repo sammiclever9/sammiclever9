@@ -40,11 +40,13 @@ The V1.0 switchback is a separate synthetic experiment. Across 160 zone-day pair
 
 ### Follow-up Lens: Survival & Missingness
 
-*Kaplan–Meier · Cox regression · Multiple imputation*
+*Kaplan-Meier · Cox regression · Multiple imputation*
 
-In 228 adults from a historical lung-cancer cohort, multiple imputation retained **227 versus 180** participants in the adjusted model. The meal-calorie hazard ratios were 0.989 (95% CI 0.888–1.103) with imputation and 0.984 (0.880–1.101) with complete cases. Neither analysis establishes a nutritional treatment effect.
+In a historical study of 228 adults with advanced lung cancer, 47 participants lacked a meal-calorie measurement but had the other information needed for an adjusted model. Filling in those measurements by multiple imputation retained **227 participants instead of 180**. The estimated hazard ratio per 250 additional meal kcal was 0.989 (95% CI 0.888-1.103) with imputation versus 0.984 (0.880-1.101) among complete cases.
 
-**[Project repository](https://github.com/sammiclever9/survival-missingness-intelligence)** · [Intelligence Hub](https://sammiclever9.github.io/studios/survival-missingness-intelligence/index.html) · [Launch Studio](https://sammiclever9.github.io/studios/survival-missingness-intelligence/studio.html) · [Download source (.zip, e9f6d99)](https://github.com/sammiclever9/survival-missingness-intelligence/archive/e9f6d9909494d80763ff3454d2ddd3d5f9b647fe.zip)
+What if the missing values were systematically lower or higher? The V1.1 Sensitivity Explorer varies those 47 imputed values from 60% lower to 60% higher in 10-point steps, then caps extreme values at fixed limits. Recorded values stay unchanged. The adjusted hazard ratio ranged from **0.987 to 1.001**. Every 95% interval included 1. This is a check on assumptions within the original cohort, not evidence that diet helps or harms patients.
+
+**[Project repository](https://github.com/sammiclever9/survival-missingness-intelligence)** · [Intelligence Hub](https://sammiclever9.github.io/studios/survival-missingness-intelligence/index.html) · [Launch Studio](https://sammiclever9.github.io/studios/survival-missingness-intelligence/studio.html) · [Sensitivity Explorer](https://sammiclever9.github.io/studios/survival-missingness-intelligence/sensitivity.html) · [V1.1 release notes](https://github.com/sammiclever9/survival-missingness-intelligence/releases/tag/v1.1.0) · [Download V1.1 source (.zip)](https://github.com/sammiclever9/survival-missingness-intelligence/archive/f43c68d343a2c53ddb567c38e3de432034cd4710.zip) · [V1.0 baseline](https://github.com/sammiclever9/survival-missingness-intelligence/releases/tag/v1.0.0) · [Compare versions](https://github.com/sammiclever9/survival-missingness-intelligence/compare/v1.0.0...v1.1.0)
 
 ## Manufacturing & operations intelligence · CleverStreams LLC
 
