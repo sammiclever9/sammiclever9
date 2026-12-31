@@ -22,9 +22,11 @@ These independent studies use public research data or explicitly synthetic scena
 
 *Python · SQL · scikit-learn*
 
-A month-separated evaluation of 4,725 completed retail sessions gave **0.342 average precision versus 0.207** for a constant score. At the cutoff set in October, 357 of 967 flagged sessions ended in a purchase. The score ranks visits retrospectively; it does not estimate the effect of an intervention.
+If an analyst can review only 100 completed shopping sessions a month, how many buyers does the model put on that list? In November, **47 of the top 100 sessions** ended in a purchase, compared with 25.35 expected from 100 random reviews. In December, **25 of the top 100** ended in a purchase, compared with 12.51 expected. The Capacity Monitor shows how the result changes at 50, 100, 250 and 500 reviews. It counts purchases that already happened, not sales caused by an intervention.
 
-**[Project repository](https://github.com/sammiclever9/retail-conversion-intelligence)** · [Intelligence Hub](https://sammiclever9.github.io/studios/retail-conversion-intelligence/index.html) · [Launch Studio](https://sammiclever9.github.io/studios/retail-conversion-intelligence/studio.html) · [Download source (.zip, 1e88a09)](https://github.com/sammiclever9/retail-conversion-intelligence/archive/1e88a09dcf349d832d70cbeb67ec1d05ffca06d2.zip)
+The V1.0 model was evaluated on 4,725 held-out sessions and achieved **0.342 average precision versus 0.207** for a constant score. Its October cutoff flagged 967 sessions and captured 357 of 976 purchases. V1.1 uses the same November and December sessions to examine review capacity and calibration; it is not a new validation sample.
+
+**[Project repository](https://github.com/sammiclever9/retail-conversion-intelligence)** · [Intelligence Hub](https://sammiclever9.github.io/studios/retail-conversion-intelligence/index.html) · [Launch Studio](https://sammiclever9.github.io/studios/retail-conversion-intelligence/studio.html) · [Capacity Monitor](https://sammiclever9.github.io/studios/retail-conversion-intelligence/monitor.html) · [V1.1 release notes](https://github.com/sammiclever9/retail-conversion-intelligence/releases/tag/v1.1.0) · [Download V1.1 source (.zip)](https://github.com/sammiclever9/retail-conversion-intelligence/archive/011f143eea1f509a3ba231acfdaa681a9b009752.zip) · [V1.0 baseline](https://github.com/sammiclever9/retail-conversion-intelligence/releases/tag/v1.0.0) · [Compare versions](https://github.com/sammiclever9/retail-conversion-intelligence/compare/v1.0.0...v1.1.0)
 
 ### Marketplace Experimentation Intelligence
 
