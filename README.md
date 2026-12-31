@@ -12,7 +12,7 @@ I build reproducible data solutions that turn complex information into trustwort
 
 ## Project portfolio
 
-Twelve public analytics and engineering projects, grouped by application. Each repository describes its methodology, evidence and how to explore or reproduce the results. For tagged releases, the download links point to the latest stable version; when a tagged release does not exist, the ZIP is pinned to the verified source commit. When a Power BI `.pbix` is available, it is linked separately; for editable `.pbip` projects, download the entire ZIP and follow the report setup instructions.
+Thirteen public analytics and engineering projects, grouped by application. Each repository describes its methodology, evidence and how to explore or reproduce the results. For tagged releases, the download links point to the latest stable version; when a tagged release does not exist, the ZIP is pinned to the verified source commit. When a Power BI `.pbix` is available, it is linked separately; for editable `.pbip` projects, download the entire ZIP and follow the report setup instructions.
 
 ## Applied research labs
 
@@ -71,6 +71,14 @@ Replayed one real University of Cincinnati IMS bearing experiment hosted by NASA
 **[Project repository](https://github.com/sammiclever9/predictive-maintenance-intelligence)** · [Download source (.zip, a7c8eda)](https://github.com/sammiclever9/predictive-maintenance-intelligence/archive/a7c8eda098b82cb44abbe01ebc267bb8032fa6d2.zip) · [Interactive studio](https://cleverstreams.com/predictive-maintenance-studio.html) · [Power BI report setup](https://github.com/sammiclever9/predictive-maintenance-intelligence/tree/a7c8eda098b82cb44abbe01ebc267bb8032fa6d2/powerbi)
 
 ## Data engineering & predictive analytics
+
+### High-Volume Pipeline Throughput Lab
+
+*Python · Multipart transfers · Data integrity · Benchmark design*
+
+An independent loopback experiment moved 4.5 million synthetic telemetry rows in 16 verified trials. At an added wait of 20 ms per part, four workers delivered a median paired speedup of **2.49× through commit**, but **1.37× when a separate full-object audit was included**. With no added wait those ratios were 1.58× and 1.15×. These measurements are local, not AWS service or wide-area network benchmarks.
+
+**[Project repository](https://github.com/sammiclever9/high-volume-pipeline-throughput-lab)** · [Intelligence Hub](https://sammiclever9.github.io/studios/high-volume-pipeline-throughput-lab/index.html) · [Launch Studio](https://sammiclever9.github.io/studios/high-volume-pipeline-throughput-lab/studio.html) · [Download source (.zip, 5668188)](https://github.com/sammiclever9/high-volume-pipeline-throughput-lab/archive/5668188a62861608f7634d47d2ba9552d94f2e08.zip)
 
 ### Retail Sales Data Pipeline
 
