@@ -74,11 +74,13 @@ Replayed one real University of Cincinnati IMS bearing experiment hosted by NASA
 
 ### High-Volume Pipeline Throughput Lab
 
-*Python · Multipart transfers · Data integrity · Benchmark design*
+*Python · Multipart transfers · Recovery testing · Data integrity*
 
-An independent loopback experiment moved 4.5 million synthetic telemetry rows in 16 verified trials. At an added wait of 20 ms per part, four workers delivered a median paired speedup of **2.49× through commit**, but **1.37× when a separate full-object audit was included**. With no added wait those ratios were 1.58× and 1.15×. These measurements are local, not AWS service or wide-area network benchmarks.
+What do you gain by resuming an interrupted upload instead of restarting? In **V1.1**, resuming saved **64 MiB** of repeat payload after 8 of 33 parts had arrived and **192 MiB** after 24 parts. All 16 outputs passed the same full-file and record-count checks. After interruption, median paired restart-to-resume time ratios through independent audit were 0.987 early and 1.057 late. Resuming consistently reduced repeat traffic in this study, not elapsed time.
 
-**[Project repository](https://github.com/sammiclever9/high-volume-pipeline-throughput-lab)** · [Intelligence Hub](https://sammiclever9.github.io/studios/high-volume-pipeline-throughput-lab/index.html) · [Launch Studio](https://sammiclever9.github.io/studios/high-volume-pipeline-throughput-lab/studio.html) · [Download source (.zip, 5668188)](https://github.com/sammiclever9/high-volume-pipeline-throughput-lab/archive/5668188a62861608f7634d47d2ba9552d94f2e08.zip)
+The **V1.0** baseline compared one sender with four on the same 4.5 million synthetic records. At 20 ms of added wait per part, the median paired speedup was 2.49x through commit and 1.37x including an independent audit. Both experiments ran on one host, not on a production network or AWS.
+
+**[Project repository](https://github.com/sammiclever9/high-volume-pipeline-throughput-lab)** · [Intelligence Hub](https://sammiclever9.github.io/studios/high-volume-pipeline-throughput-lab/index.html) · [Launch Studio](https://sammiclever9.github.io/studios/high-volume-pipeline-throughput-lab/studio.html) · [V1.1 release notes](https://github.com/sammiclever9/high-volume-pipeline-throughput-lab/releases/tag/v1.1.0) · [Download V1.1 code (.zip)](https://github.com/sammiclever9/high-volume-pipeline-throughput-lab/archive/refs/tags/v1.1.0.zip) · [Download synthetic data (258.8 MiB)](https://github.com/sammiclever9/high-volume-pipeline-throughput-lab/releases/download/v1.1.0/synthetic.tsv.gz) · [V1.0 baseline](https://github.com/sammiclever9/high-volume-pipeline-throughput-lab/releases/tag/v1.0.0)
 
 ### Retail Sales Data Pipeline
 
