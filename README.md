@@ -12,7 +12,35 @@ I build reproducible data solutions that turn complex information into trustwort
 
 ## Project portfolio
 
-Nine public analytics and engineering projects, grouped by application. Each repository describes its methodology, evidence and how to explore or reproduce the results. For tagged releases, the download links point to the latest stable version; when a tagged release does not exist, the ZIP is pinned to the verified source commit. When a Power BI `.pbix` is available, it is linked separately; for editable `.pbip` projects, download the entire ZIP and follow the report setup instructions.
+Twelve public analytics and engineering projects, grouped by application. Each repository describes its methodology, evidence and how to explore or reproduce the results. For tagged releases, the download links point to the latest stable version; when a tagged release does not exist, the ZIP is pinned to the verified source commit. When a Power BI `.pbix` is available, it is linked separately; for editable `.pbip` projects, download the entire ZIP and follow the report setup instructions.
+
+## Applied research labs
+
+These independent studies use public research data or explicitly synthetic scenarios. Each has a short decision brief and an interactive studio.
+
+### Retail Conversion Intelligence
+
+*Python · SQL · scikit-learn*
+
+A month-separated evaluation of 4,725 completed retail sessions gave **0.342 average precision versus 0.207** for a constant score. At the cutoff set in October, 357 of 967 flagged sessions ended in a purchase. The score ranks visits retrospectively; it does not estimate the effect of an intervention.
+
+**[Project repository](https://github.com/sammiclever9/retail-conversion-intelligence)** · [Intelligence Hub](https://sammiclever9.github.io/studios/retail-conversion-intelligence/index.html) · [Launch Studio](https://sammiclever9.github.io/studios/retail-conversion-intelligence/studio.html) · [Download source (.zip, 1e88a09)](https://github.com/sammiclever9/retail-conversion-intelligence/archive/1e88a09dcf349d832d70cbeb67ec1d05ffca06d2.zip)
+
+### Marketplace Experimentation Intelligence
+
+*Python · SciPy · Randomization inference*
+
+A synthetic dispatch switchback across 160 randomized zone-day pairs increased conversion **2.23 percentage points (95% CI 1.31–3.14)**. The upper limit for additional late orders was 0.62 per 100 eligible arrivals, above the pre-set 0.35 margin. The decision was to hold expansion; these are simulated results.
+
+**[Project repository](https://github.com/sammiclever9/marketplace-experimentation-intelligence)** · [Intelligence Hub](https://sammiclever9.github.io/studios/marketplace-experimentation-intelligence/index.html) · [Launch Studio](https://sammiclever9.github.io/studios/marketplace-experimentation-intelligence/studio.html) · [Download source (.zip, 1d5c096)](https://github.com/sammiclever9/marketplace-experimentation-intelligence/archive/1d5c096ea2db76c172457e9ea8fed03ffe969423.zip)
+
+### Follow-up Lens: Survival & Missingness
+
+*Kaplan–Meier · Cox regression · Multiple imputation*
+
+In 228 adults from a historical lung-cancer cohort, multiple imputation retained **227 versus 180** participants in the adjusted model. The meal-calorie hazard ratios were 0.989 (95% CI 0.888–1.103) with imputation and 0.984 (0.880–1.101) with complete cases. Neither analysis establishes a nutritional treatment effect.
+
+**[Project repository](https://github.com/sammiclever9/survival-missingness-intelligence)** · [Intelligence Hub](https://sammiclever9.github.io/studios/survival-missingness-intelligence/index.html) · [Launch Studio](https://sammiclever9.github.io/studios/survival-missingness-intelligence/studio.html) · [Download source (.zip, e9f6d99)](https://github.com/sammiclever9/survival-missingness-intelligence/archive/e9f6d9909494d80763ff3454d2ddd3d5f9b647fe.zip)
 
 ## Manufacturing & operations intelligence · CleverStreams LLC
 
